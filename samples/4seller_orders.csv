@@ -1,0 +1,3 @@
+order_id,shop_id,sku,quantity,item_price,order_price,currency,item_title,label_url
+TMU-10001,temu-us-main,SKU-RED-M,1,19.99,29.98,USD,Classic red cotton shirt size M,C:\labels\TMU-10001.pdf
+TMU-10001,temu-us-main,SKU-CAP-BLK,2,4.995,29.98,USD,Black everyday cap,C:\labels\TMU-10001.pdf
